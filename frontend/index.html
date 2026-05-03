@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+</head>
+<body>
+
+<form onsubmit="signup(event)">
+  <h2>Signup</h2>
+  <input id="name" placeholder="Name" required>
+  <input id="email" placeholder="Email" type="email" required>
+  <input id="password" placeholder="Password" type="password" required>
+  <select id="role" required>
+    <option value="admin">Admin</option>
+    <option value="member">Member</option>
+  </select>
+  <button type="submit">Signup</button>
+</form>
+
+<form onsubmit="login(event)">
+  <h2>Login</h2>
+  <input id="loginEmail" placeholder="Email" type="email" required>
+  <input id="loginPassword" placeholder="Password" type="password" required>
+  <button type="submit">Login</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>

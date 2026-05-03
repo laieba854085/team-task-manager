@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+</head>
+<body>
+
+<h2>Create Project</h2>
+<input id="projectName" placeholder="Project name">
+<input id="projectDescription" placeholder="Project description">
+<button onclick="createProject()">Save Project</button>
+
+<h2>Projects</h2>
+<ul id="projectList"></ul>
+
+<h2>Create Task</h2>
+<input id="title" placeholder="Task title">
+<input id="assignedTo" placeholder="User ID">
+<select id="projectId"></select>
+<button onclick="createTask()">Create</button>
+
+<h2>Tasks</h2>
+<ul id="taskList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
